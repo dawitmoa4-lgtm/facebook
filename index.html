@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Facebook Clone</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-left">
+            <div class="logo">
+                <i class="fab fa-facebook"></i>
+                <span>facebook</span>
+            </div>
+            <div class="search-box">
+                <i class="fas fa-search"></i>
+                <input type="text" placeholder="Search Facebook">
+            </div>
+        </div>
+        <div class="nav-center">
+            <a href="#" class="nav-item active" data-tab="feed">
+                <i class="fas fa-home"></i>
+            </a>
+            <a href="#" class="nav-item" data-tab="watch">
+                <i class="fas fa-tv"></i>
+            </a>
+            <a href="#" class="nav-item" data-tab="marketplace">
+                <i class="fas fa-store"></i>
+            </a>
+            <a href="#" class="nav-item" data-tab="groups">
+                <i class="fas fa-users"></i>
+            </a>
+            <a href="#" class="nav-item" data-tab="games">
+                <i class="fas fa-gamepad"></i>
+            </a>
+        </div>
+        <div class="nav-right">
+            <div class="user-menu">
+                <img src="https://i.pravatar.cc/40" alt="User" class="user-avatar">
+                <span>John</span>
+            </div>
+            <div class="nav-icons">
+                <a href="#" class="icon"><i class="fas fa-plus"></i></a>
+                <a href="#" class="icon"><i class="fab fa-facebook-messenger"></i></a>
+                <a href="#" class="icon"><i class="fas fa-bell"></i></a>
+                <a href="#" class="icon"><i class="fas fa-caret-down"></i></a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+        <!-- Left Sidebar -->
+        <aside class="left-sidebar">
+            <div class="sidebar-content">
+                <div class="user-info">
+                    <img src="dave.png" alt="User" width="30">
+                    <span>Dawit Moa</span>
+                </div>
+                <a href="#" class="sidebar-item">
+                    <i class="fas fa-user-friends"></i>
+                    <span>Friends</span>
+                </a>
+                <a href="#" class="sidebar-item">
+                    <i class="fas fa-flag"></i>
+                    <span>Pages</span>
+                </a>
+                <a href="#" class="sidebar-item">
+                    <i class="fas fa-users"></i>
+                    <span>Groups</span>
+                </a>
+                <a href="#" class="sidebar-item">
+                    <i class="fas fa-store"></i>
+                    <span>Marketplace</span>
+                </a>
+                <a href="#" class="sidebar-item">
+                    <i class="fas fa-tv"></i>
+                    <span>Watch</span>
+                </a>
+                <a href="#" class="sidebar-item">
+                    <i class="fas fa-calendar"></i>
+                    <span>Events</span>
+                </a>
+                <a href="#" class="sidebar-item">
+                    <i class="fas fa-history"></i>
+                    <span>Memories</span>
+                </a>
+                <a href="#" class="sidebar-item">
+                    <i class="fas fa-bookmark"></i>
+                    <span>Saved</span>
+                </a>
+                <a href="#" class="sidebar-item">
+                    <i class="fas fa-chevron-down"></i>
+                    <span>See More</span>
+                </a>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Create Post -->
+            <div class="create-post">
+                <div class="post-top">
+                    <img src="https://i.pravatar.cc/40" alt="User" class="user-avatar">
+                    <input type="text" placeholder="What's on your mind, John?" id="post-input">
+                </div>
+                <div class="post-options">
+                    <button class="post-option">
+                        <i class="fas fa-video" style="color: #f02849;"></i>
+                        <span>Live Video</span>
+                    </button>
+                    <button class="post-option">
+                        <i class="fas fa-images" style="color: #45bd62;"></i>
+                        <span>Photo/Video</span>
+                    </button>
+                    <button class="post-option">
+                        <i class="fas fa-smile" style="color: #f7b928;"></i>
+                        <span>Feeling/Activity</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Posts Feed -->
+            <div class="posts-feed" id="posts-container">
+                <!-- Posts will be dynamically added here -->
+            </div>
+        </main>
+
+        <!-- Right Sidebar -->
+        <aside class="right-sidebar">
+            <div class="sidebar-content">
+                <div class="sidebar-title">
+                    <h3>Sponsored</h3>
+                </div>
+                <div class="sponsored-item">
+                    <img src="https://images.unsplash.com/photo-1499951360447-b19be8fe80f5?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80" alt="Ad">
+                    <div class="sponsored-info">
+                        <strong>Learn Web Development</strong>
+                        <span>website.com</span>
+                    </div>
+                </div>
+                
+                <div class="sidebar-title">
+                    <h3>Birthdays</h3>
+                </div>
+                <div class="birthday-item">
+                    <i class="fas fa-birthday-cake"></i>
+                    <span><strong>Jane Smith</strong> has a birthday today</span>
+                </div>
+
+                <div class="sidebar-title">
+                    <h3>Contacts</h3>
+                </div>
+                <div class="contact-item">
+                    <img src="https://i.pravatar.cc/40?img=1" alt="Friend">
+                    <span>Alice Johnson</span>
+                </div>
+                <div class="contact-item">
+                    <img src="https://i.pravatar.cc/40?img=2" alt="Friend">
+                    <span>Bob Williams</span>
+                </div>
+                <div class="contact-item">
+                    <img src="https://i.pravatar.cc/40?img=3" alt="Friend">
+                    <span>Carol Davis</span>
+                </div>
+                <div class="contact-item">
+                    <img src="https://i.pravatar.cc/40?img=4" alt="Friend">
+                    <span>David Miller</span>
+                </div>
+            </div>
+        </aside>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
